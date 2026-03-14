@@ -48,7 +48,8 @@ const Enrollment_Form = ({ courses, isEnrollModalOpen, setIsEnrollModalOpen }) =
         };
 
         try {
-       await fetch("https://script.google.com/macros/s/AKfycbwbbkvERvDA8hgFMKhOvyHPTFMdsP0utKuNnc09q1PdtJ2F2BbCWGqjcCpfhjHeepdd/exec", {
+          //Replace "Enrollment_Sheet_URL" with your actual Google Apps Script URL of Enrollment Course
+          await fetch("Enrollment_Sheet_URL", {
           method: "POST",
           mode: "no-cors",
           headers: {

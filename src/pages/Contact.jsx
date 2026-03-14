@@ -37,7 +37,8 @@ const Contact = () => {
       type: "Contact Form"
     };
 
-    await fetch("https://script.google.com/macros/s/AKfycbx_-M4Hy-bOK7Vhn1fzAbCmMPNFvkB5x79YRcoUN_4BxjCBSOOjSfzG5AYZ6Ss966fSyA/exec", {
+    // Replace "Specific_Training+Contact_Sheet_URL" with your actual Training+Contact Script URL for Specific Training Contact
+    await fetch("Specific_Training+Contact_Sheet_URL", {
       method: "POST",
       mode: "no-cors",
       headers: {
